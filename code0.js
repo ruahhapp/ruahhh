@@ -350,11 +350,11 @@ let elseEventsChainSatisfied = false;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.variable.variableChildExists(runtimeScene.getScene().getVariables().getFromIndex(18), gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsString());
+isConditionTrue_0 = gdjs.evtTools.variable.variableChildExists(runtimeScene.getScene().getVariables().getFromIndex(22), gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsString());
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("santo2"), gdjs.Escena_32principalCode.GDsanto2Objects2);
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects2.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects2[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(18).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsString()).getChild("nombre").getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects2[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(22).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsString()).getChild("nombre").getAsString());
 }
 }
 elseEventsChainSatisfied = true;
@@ -464,10 +464,10 @@ gdjs.Escena_32principalCode.eventsList2 = function(runtimeScene) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber()).getChild("referencia").getAsString() == runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString());
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber()).getChild("referencia").getAsString() == runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString());
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(1);
 }
 }
 
@@ -488,7 +488,7 @@ variables._declare("I", variable);
 }
 gdjs.Escena_32principalCode.localVariables.push(variables);
 }
-const repeatCount4 = gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(8));
+const repeatCount4 = gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(12));
 for (let repeatIndex4 = 0;repeatIndex4 < repeatCount4;++repeatIndex4) {
 
 gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).setNumber(repeatIndex4);
@@ -510,7 +510,7 @@ gdjs.Escena_32principalCode.localVariables.pop();
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() == 1);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber() == 1);
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2 */
@@ -540,7 +540,7 @@ gdjs.Escena_32principalCode.eventsList4 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Escena_32principalCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtsExt__Share__Share.func(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("versiculo").getAsString() + " (" + runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString() + ")", "", "Compartir versiculo", null), (runtimeScene) => (gdjs.Escena_32principalCode.asyncCallback34057044(runtimeScene, asyncObjectsList)), 34057044, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtsExt__Share__Share.func(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("versiculo").getAsString() + " (" + runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString() + ")", "", "Compartir versiculo", null), (runtimeScene) => (gdjs.Escena_32principalCode.asyncCallback34057044(runtimeScene, asyncObjectsList)), 34057044, asyncObjectsList);
 }
 }
 
@@ -557,10 +557,10 @@ gdjs.Escena_32principalCode.eventsList5 = function(runtimeScene) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber()).getChild("referencia").getAsString() == runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString());
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getChild(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber()).getChild("referencia").getAsString() == runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString());
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber());
+{runtimeScene.getScene().getVariables().getFromIndex(8).setNumber(gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).getAsNumber());
 }
 }
 
@@ -581,7 +581,7 @@ variables._declare("I", variable);
 }
 gdjs.Escena_32principalCode.localVariables.push(variables);
 }
-const repeatCount5 = gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(8));
+const repeatCount5 = gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(12));
 for (let repeatIndex5 = 0;repeatIndex5 < repeatCount5;++repeatIndex5) {
 
 gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).setNumber(repeatIndex5);
@@ -603,12 +603,12 @@ gdjs.Escena_32principalCode.localVariables.pop();
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.variable.variableRemoveAt(runtimeScene.getScene().getVariables().getFromIndex(8), runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber());
+{gdjs.evtTools.variable.variableRemoveAt(runtimeScene.getScene().getVariables().getFromIndex(12), runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(0).setString(gdjs.evtTools.network.variableStructureToJSON(runtimeScene.getScene().getVariables().getFromIndex(8)));
+{runtimeScene.getGame().getVariables().getFromIndex(0).setString(gdjs.evtTools.network.variableStructureToJSON(runtimeScene.getScene().getVariables().getFromIndex(12)));
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("ruah", "guardados", runtimeScene.getGame().getVariables().getFromIndex(0).getAsString());
 }
@@ -625,7 +625,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2, gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3);
 
 gdjs.copyArray(runtimeScene.getObjects("toast_texto"), gdjs.Escena_32principalCode.GDtoast_9595textoObjects3);
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(0);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3[i].getBehavior("Animation").setAnimationName("Gris");
@@ -651,23 +651,23 @@ let elseEventsChainSatisfied = false;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber() == 0);
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2, gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3);
 
 gdjs.copyArray(runtimeScene.getObjects("toast_texto"), gdjs.Escena_32principalCode.GDtoast_9595textoObjects3);
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(8)));
+{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(12)));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(8).getChild(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber()).getChild("referencia").setString(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString());
+{runtimeScene.getScene().getVariables().getFromIndex(12).getChild(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber()).getChild("referencia").setString(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString());
 }
-{runtimeScene.getScene().getVariables().getFromIndex(8).getChild(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber()).getChild("versiculo").setString(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("versiculo").getAsString());
+{runtimeScene.getScene().getVariables().getFromIndex(12).getChild(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber()).getChild("versiculo").setString(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("versiculo").getAsString());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(0).setString(gdjs.evtTools.network.variableStructureToJSON(runtimeScene.getScene().getVariables().getFromIndex(8)));
+{runtimeScene.getGame().getVariables().getFromIndex(0).setString(gdjs.evtTools.network.variableStructureToJSON(runtimeScene.getScene().getVariables().getFromIndex(12)));
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("ruah", "guardados", runtimeScene.getGame().getVariables().getFromIndex(0).getAsString());
 }
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(1);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDbtn_9595guardarObjects3[i].getBehavior("Animation").setAnimationName("Rojo");
@@ -689,7 +689,7 @@ elseEventsChainSatisfied = true;
 if (!elseEventsChainSatisfied) {
 let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(8).setNumber(-1);
 }
 
 { //Subevents
@@ -750,7 +750,7 @@ gdjs.copyArray(runtimeScene.getObjects("toast_texto"), gdjs.Escena_32principalCo
 gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode.GDtoast_9595verObjects2);
 {gdjs.evtTools.storage.readStringFromJSONFile("ruah", "guardados", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(0));
 }
-{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(0).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(8));
+{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(0).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(12));
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects2.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDtoast_9595fondoObjects2[i].hide();
@@ -768,9 +768,9 @@ gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode
     gdjs.Escena_32principalCode.GDcruz_9595toastObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(-1);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2[i].getBehavior("Animation").setAnimationName("Gris");
@@ -786,13 +786,13 @@ gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() != runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber());
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber() != runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber());
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("btn_guardar"), gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2);
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber());
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber());
 }
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(0);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2[i].getBehavior("Animation").setAnimationName("Gris");
@@ -825,7 +825,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbtn_9595compartirObject
 gdjs.Escena_32principalCode.GDbtn_9595compartirObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -868,7 +868,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2
 gdjs.Escena_32principalCode.GDbtn_9595guardarObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -881,7 +881,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.Escena_32principalCode.mapOfGDgdjs_9546Escena_959532principalCode_9546GDabajo2Objects2Objects, runtimeScene, true, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() == 0);
 }
 }
 }
@@ -889,7 +889,7 @@ isConditionTrue_0 = false;
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(1);
 }
 
 { //Subevents
@@ -947,7 +947,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDcruz_9595toastObjects2.
 gdjs.Escena_32principalCode.GDcruz_9595toastObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -992,7 +992,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.l
 gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -1003,7 +1003,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Escena_32principalCode.userFunc0x1896518 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Escena_32principalCode.userFunc0x33f6400 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -1080,12 +1080,12 @@ objects.push.apply(objects,gdjs.Escena_32principalCode.GDtoast_9595textoObjects1
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDtoast_9595verObjects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDcruz_9595toastObjects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1);
-gdjs.Escena_32principalCode.userFunc0x1896518(runtimeScene, objects);
+gdjs.Escena_32principalCode.userFunc0x33f6400(runtimeScene, objects);
 
 }
 
 
-};gdjs.Escena_32principalCode.userFunc0x174db70 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Escena_32principalCode.userFunc0x35962f8 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -1138,12 +1138,12 @@ objects.push.apply(objects,gdjs.Escena_32principalCode.GDNewSprite7Objects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDNewSprite8Objects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDNewSprite9Objects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDfondo_95952Objects1);
-gdjs.Escena_32principalCode.userFunc0x174db70(runtimeScene, objects);
+gdjs.Escena_32principalCode.userFunc0x35962f8(runtimeScene, objects);
 
 }
 
 
-};gdjs.Escena_32principalCode.userFunc0x9987a8 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Escena_32principalCode.userFunc0x35965a8 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -1178,12 +1178,12 @@ const objects = [];
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDAvisoFondoObjects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1);
-gdjs.Escena_32principalCode.userFunc0x9987a8(runtimeScene, objects);
+gdjs.Escena_32principalCode.userFunc0x35965a8(runtimeScene, objects);
 
 }
 
 
-};gdjs.Escena_32principalCode.userFunc0xf3bcd0 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Escena_32principalCode.userFunc0x1519ab8 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -1216,12 +1216,12 @@ gdjs.copyArray(runtimeScene.getObjects("TextoEntendido"), gdjs.Escena_32principa
 const objects = [];
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDAvisoTextoObjects1);
 objects.push.apply(objects,gdjs.Escena_32principalCode.GDTextoEntendidoObjects1);
-gdjs.Escena_32principalCode.userFunc0xf3bcd0(runtimeScene, objects);
+gdjs.Escena_32principalCode.userFunc0x1519ab8(runtimeScene, objects);
 
 }
 
 
-};gdjs.Escena_32principalCode.userFunc0x174e240 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Escena_32principalCode.userFunc0x13bcb60 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const ct = runtimeScene.getGame().getVariables().get('ColorTema').getAsString();
   const p = ct.split(';').map(Number);
@@ -1233,7 +1233,7 @@ gdjs.Escena_32principalCode.eventsList13 = function(runtimeScene) {
 {
 
 
-gdjs.Escena_32principalCode.userFunc0x174e240(runtimeScene);
+gdjs.Escena_32principalCode.userFunc0x13bcb60(runtimeScene);
 
 }
 
@@ -1245,9 +1245,136 @@ gdjs.Escena_32principalCode.userFunc0x174e240(runtimeScene);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) > 0.0005);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+};gdjs.Escena_32principalCode.eventsList15 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-{gdjs.evtTools.storage.readNumberFromJSONFile("ruah", "anuncioMostrado", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(29));
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) * 0.35);
+}
+
+{ //Subevents
+gdjs.Escena_32principalCode.eventsList14(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 2);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 2, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(2);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 585 + 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + 585 - 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300 - 1266 + 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), 2400 + 1266 - 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Capa abajo", 0);
+}
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Aviso", 0);
+}
+}
+
+}
+
+
+};gdjs.Escena_32principalCode.eventsList16 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtTools.storage.readNumberFromJSONFile("ruah", "anuncioMostrado", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(33));
 }
 {gdjs.evtTools.storage.readStringFromJSONFile("ruah", "tema", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(5));
 }
@@ -1261,7 +1388,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(33).getAsNumber() == 0);
 }
 if (isConditionTrue_0) {
 {gdjs.adMob.loadAppOpen("ca-app-pub-4028765325839808/4797737898", "ca-app-pub-4028765325839808/3352794280", false, false);
@@ -1279,13 +1406,13 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.adMob.isAppOpenReady();
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(33).getAsNumber() == 0);
 }
 }
 if (isConditionTrue_0) {
 {gdjs.adMob.showAppOpen();
 }
-{runtimeScene.getScene().getVariables().getFromIndex(29).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(33).setNumber(1);
 }
 {gdjs.evtTools.storage.writeNumberInJSONFile("ruah", "anuncioMostrado", 1);
 }
@@ -1313,7 +1440,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisa
 gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1360,7 +1487,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioO
 gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1407,7 +1534,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_95
 gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1449,7 +1576,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595cancione
 gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1496,7 +1623,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595oracione
 gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1543,7 +1670,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeli
 gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1561,7 +1688,7 @@ isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.Escena_32principalCo
 if (isConditionTrue_0) {
 {runtimeScene.getGame().getVariables().getFromIndex(21).setString("VERSICULO DEL DIA");
 }
-{runtimeScene.getGame().getVariables().getFromIndex(20).setString(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("versiculo").getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "— REFLEXIÓN —" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("explicacion").getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("versiculo").getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "— REFLEXIÓN —" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("explicacion").getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("escena principal");
 }
@@ -1591,7 +1718,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDsantoObjects1.length;i<
 gdjs.Escena_32principalCode.GDsantoObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1623,18 +1750,18 @@ isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("texto_refe"), gdjs.Escena_32principalCode.GDtexto_9595refeObjects1);
 gdjs.copyArray(runtimeScene.getObjects("versiculo_diario"), gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1);
-{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(25).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(17));
+{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(25).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(21));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000));
+{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber(), 60));
+{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber(), 60));
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDtexto_9595refeObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtexto_9595refeObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString());
+    gdjs.Escena_32principalCode.GDtexto_9595refeObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("versiculo").getAsString());
+    gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("versiculo").getAsString());
 }
 }
 }
@@ -1660,7 +1787,7 @@ isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 {gdjs.Escena_32principalCode.localVariables[0].getFromIndex(0).setString(gdjs.evtTools.string.subStr("0" + gdjs.evtTools.common.toString(gdjs.evtTools.runtimeScene.getTime(runtimeScene, "mon") + 1), gdjs.evtTools.string.strLen(gdjs.evtTools.common.toString(gdjs.evtTools.runtimeScene.getTime(runtimeScene, "mon") + 1)) - 1, 2) + "-" + gdjs.evtTools.string.subStr("0" + gdjs.evtTools.common.toString(gdjs.evtTools.runtimeScene.getTime(runtimeScene, "mday")), gdjs.evtTools.string.strLen(gdjs.evtTools.common.toString(gdjs.evtTools.runtimeScene.getTime(runtimeScene, "mday"))) - 1, 2));
 }
-{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(15).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(18));
+{gdjs.evtTools.network.jsonToVariableStructure(runtimeScene.getGame().getVariables().getFromIndex(15).getAsString(), runtimeScene.getScene().getVariables().getFromIndex(22));
 }
 
 { //Subevents
@@ -1718,21 +1845,21 @@ gdjs.Escena_32principalCode.eventsList1(runtimeScene);} //End of subevents
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000) != runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber());
+{isConditionTrue_0 = (Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000) != runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber());
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("texto_refe"), gdjs.Escena_32principalCode.GDtexto_9595refeObjects1);
 gdjs.copyArray(runtimeScene.getObjects("versiculo_diario"), gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000));
+{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(Math.floor((gdjs.evtTools.runtimeScene.getTime(runtimeScene, "timestamp") - (gdjs.evtTools.runtimeScene.getTime(runtimeScene, "hour") * 3600 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "min") * 60 + gdjs.evtTools.runtimeScene.getTime(runtimeScene, "sec")) * 1000) / 86400000));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber(), 60));
+{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber(), 60));
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDtexto_9595refeObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtexto_9595refeObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("referencia").getAsString());
+    gdjs.Escena_32principalCode.GDtexto_9595refeObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("referencia").getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber()).getChild("versiculo").getAsString());
+    gdjs.Escena_32principalCode.GDversiculo_9595diarioObjects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(21).getChild(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()).getChild("versiculo").getAsString());
 }
 }
 }
@@ -1756,7 +1883,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDmenuObjects1.length;i<l
 gdjs.Escena_32principalCode.GDmenuObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -1796,7 +1923,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDNewSprite8Objects1.leng
 gdjs.Escena_32principalCode.GDNewSprite8Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -1826,13 +1953,13 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(24).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(21).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(25).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(22).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(26).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(27).setNumber(0);
 }
 }
 
@@ -1846,11 +1973,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(22).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(26).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(runtimeScene.getScene().getVariables().getFromIndex(22).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(27).setNumber(runtimeScene.getScene().getVariables().getFromIndex(26).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(22).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(26).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0));
 }
 }
 
@@ -1865,13 +1992,13 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()) > 2);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(27).getAsNumber()) > 2);
 }
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber()), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(27).getAsNumber()), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(23).mul(0.88);
+{runtimeScene.getScene().getVariables().getFromIndex(27).mul(0.88);
 }
 }
 
@@ -1882,7 +2009,10 @@ if (isConditionTrue_0) {
 
 
 let isConditionTrue_0 = false;
-{
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
 {gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300, 2400), "", 0);
 }
 }
@@ -1922,7 +2052,7 @@ gdjs.copyArray(runtimeScene.getObjects("entendido"), gdjs.Escena_32principalCode
     gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(0);
 }
 }
 
@@ -1945,7 +2075,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDinstalarObjects1.length
 gdjs.Escena_32principalCode.GDinstalarObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() == 0);
 }
 }
 if (isConditionTrue_0) {
@@ -1967,7 +2097,7 @@ gdjs.copyArray(runtimeScene.getObjects("info"), gdjs.Escena_32principalCode.GDin
 gdjs.copyArray(runtimeScene.getObjects("menu"), gdjs.Escena_32principalCode.GDmenuObjects1);
 gdjs.copyArray(runtimeScene.getObjects("santo"), gdjs.Escena_32principalCode.GDsantoObjects1);
 gdjs.copyArray(runtimeScene.getObjects("segundo_fondo"), gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(1);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].setY(2800);
@@ -2078,13 +2208,13 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDentendidoObjects1.lengt
 gdjs.Escena_32principalCode.GDentendidoObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() == 1);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() == 1);
 }
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("NewSprite10"), gdjs.Escena_32principalCode.GDNewSprite10Objects1);
 /* Reuse gdjs.Escena_32principalCode.GDentendidoObjects1 */
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(2);
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(2);
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Tween").addObjectPositionYTween2("popup", 2800, runtimeScene.getGame().getNamedEasingsManager().resolve("easeInCubic", ""), 0.5, false);
@@ -2105,7 +2235,7 @@ gdjs.copyArray(runtimeScene.getObjects("NewSprite10"), gdjs.Escena_32principalCo
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() == 2);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() == 2);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -2217,7 +2347,7 @@ gdjs.copyArray(runtimeScene.getObjects("segundo_fondo"), gdjs.Escena_32principal
     gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Tween").removeTween("popup");
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(0);
 }
 }
 
@@ -2441,11 +2571,11 @@ gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode
     gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").enableEffect("RosaClaro", false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(2).setString("36;72;140");
+{runtimeScene.getScene().getVariables().getFromIndex(6).setString("36;72;140");
 }
 {runtimeScene.getGame().getVariables().getFromIndex(6).setString("55;105;165");
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString("218;231;245");
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("218;231;245");
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -3681,76 +3811,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -3827,76 +3957,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -4119,13 +4249,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -4139,13 +4269,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -4179,40 +4309,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -4253,40 +4383,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -4401,13 +4531,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -4421,13 +4551,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -4461,10 +4591,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -4475,10 +4605,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -4820,11 +4950,11 @@ gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode
     gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").enableEffect("RosaClaro", false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(2).setString("150;118;40");
+{runtimeScene.getScene().getVariables().getFromIndex(6).setString("150;118;40");
 }
 {runtimeScene.getGame().getVariables().getFromIndex(6).setString("165;135;65");
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString("245;236;210");
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("245;236;210");
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -6060,76 +6190,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -6206,76 +6336,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -6498,13 +6628,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -6518,13 +6648,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -6558,40 +6688,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -6632,40 +6762,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -6780,13 +6910,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -6800,13 +6930,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -6840,10 +6970,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -6854,10 +6984,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -7199,11 +7329,11 @@ gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode
     gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").enableEffect("RosaClaro", true);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(2).setString("155;70;110");
+{runtimeScene.getScene().getVariables().getFromIndex(6).setString("155;70;110");
 }
 {runtimeScene.getGame().getVariables().getFromIndex(6).setString("170;105;135");
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString("248;226;235");
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("248;226;235");
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -8439,76 +8569,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -8585,76 +8715,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -8877,13 +9007,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -8897,13 +9027,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -8937,40 +9067,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -9011,40 +9141,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -9159,13 +9289,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -9179,13 +9309,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -9219,10 +9349,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -9233,10 +9363,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -12340,7 +12470,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDinfoObjects1.length;i<l
 gdjs.Escena_32principalCode.GDinfoObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -12367,7 +12497,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDmenuObjects1.length;i<l
 gdjs.Escena_32principalCode.GDmenuObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -12397,7 +12527,7 @@ for (var i = 0, k = 0, l = gdjs.Escena_32principalCode.GDcalendaeioObjects1.leng
 gdjs.Escena_32principalCode.GDcalendaeioObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa abajo", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -12518,7 +12648,7 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(0);
 }
 }
 
@@ -12575,9 +12705,9 @@ gdjs.copyArray(runtimeScene.getObjects("segundo_fondo"), gdjs.Escena_32principal
 gdjs.copyArray(runtimeScene.getObjects("toast_fondo"), gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1);
 gdjs.copyArray(runtimeScene.getObjects("toast_texto"), gdjs.Escena_32principalCode.GDtoast_9595textoObjects1);
 gdjs.copyArray(runtimeScene.getObjects("toast_ver"), gdjs.Escena_32principalCode.GDtoast_9595verObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(2).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
+{runtimeScene.getScene().getVariables().getFromIndex(6).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
     gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -13048,76 +13178,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -13194,76 +13324,76 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.len
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595principalObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595rosarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595oracionesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595cancioneroObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595modomisaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595misas_9595cerca_9595de_9595m_95237_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbot_95243n_9595evangeliodiarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcalendaeioObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcalendaeioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsegundo_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95953Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_9595de_9595abajoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDsanto2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDsanto2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595guardarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595fondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595textoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595textoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDtoast_9595verObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDtoast_9595verObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDcruz_9595toastObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDcruz_9595toastObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDbtn_9595compartirObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length ;i < len;++i) {
@@ -13844,40 +13974,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -13918,40 +14048,40 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDinstalarObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDentendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDentendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite10Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite10Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite3Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite4Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite5Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite6Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite7Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite7Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite8Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite8Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDNewSprite9Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDNewSprite9Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDinstalarObjects1.length ;i < len;++i) {
@@ -14066,13 +14196,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDfondo_95952Objects1.length ;i
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -14086,13 +14216,13 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoFondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoSiObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoFondoObjects1.length ;i < len;++i) {
@@ -14126,10 +14256,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDBtnAvisoNoObjects1.length ;i 
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -14140,10 +14270,10 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDAvisoTextoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length ;i < len;++i) {
-    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Escena_32principalCode.GDTextoEntendidoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Escena_32principalCode.GDAvisoTextoObjects1.length ;i < len;++i) {
@@ -14257,7 +14387,7 @@ gdjs.Escena_32principalCode.eventsList13(runtimeScene);} //End of subevents
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() == 1);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 1);
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("texto_refe"), gdjs.Escena_32principalCode.GDtexto_9595refeObjects1);
@@ -14280,7 +14410,7 @@ gdjs.copyArray(runtimeScene.getObjects("versiculo_diario"), gdjs.Escena_32princi
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() == 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 0);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -14900,6 +15030,139 @@ for(var i = 0, len = gdjs.Escena_32principalCode.GDTextoEntendidoObjects1.length
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtsExt__PinchGesture__EnableCameraPinch.func(runtimeScene, true, null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchLayer.func(runtimeScene, "", null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchConstraint.func(runtimeScene, "Zoom only", null);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 4);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 4, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Capa abajo", 0);
+}
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Aviso", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - gdjs.evtTools.input.getCursorX(runtimeScene, "", 0)), "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+gdjs.Escena_32principalCode.eventsList15(runtimeScene);
+}
+
+
 };
 
 gdjs.Escena_32principalCode.func = function(runtimeScene) {
@@ -15221,7 +15484,7 @@ gdjs.Escena_32principalCode.GDcruz_9595toastObjects5.length = 0;
 gdjs.Escena_32principalCode.GDcruz_9595toastObjects6.length = 0;
 gdjs.Escena_32principalCode.GDcruz_9595toastObjects7.length = 0;
 
-gdjs.Escena_32principalCode.eventsList14(runtimeScene);
+gdjs.Escena_32principalCode.eventsList16(runtimeScene);
 gdjs.Escena_32principalCode.GDfondo_9595principalObjects1.length = 0;
 gdjs.Escena_32principalCode.GDfondo_9595principalObjects2.length = 0;
 gdjs.Escena_32principalCode.GDfondo_9595principalObjects3.length = 0;

@@ -3,50 +3,71 @@ gdjs.temaCode.localVariables = [];
 gdjs.temaCode.idToCallbackMap = new Map();
 gdjs.temaCode.GDNewSpriteObjects1= [];
 gdjs.temaCode.GDNewSpriteObjects2= [];
+gdjs.temaCode.GDNewSpriteObjects3= [];
 gdjs.temaCode.GDNewSprite2Objects1= [];
 gdjs.temaCode.GDNewSprite2Objects2= [];
+gdjs.temaCode.GDNewSprite2Objects3= [];
 gdjs.temaCode.GDNewSprite3Objects1= [];
 gdjs.temaCode.GDNewSprite3Objects2= [];
+gdjs.temaCode.GDNewSprite3Objects3= [];
 gdjs.temaCode.GDTemaVerdeObjects1= [];
 gdjs.temaCode.GDTemaVerdeObjects2= [];
+gdjs.temaCode.GDTemaVerdeObjects3= [];
 gdjs.temaCode.GDTemaAzulObjects1= [];
 gdjs.temaCode.GDTemaAzulObjects2= [];
+gdjs.temaCode.GDTemaAzulObjects3= [];
 gdjs.temaCode.GDTemaAmarilloObjects1= [];
 gdjs.temaCode.GDTemaAmarilloObjects2= [];
+gdjs.temaCode.GDTemaAmarilloObjects3= [];
 gdjs.temaCode.GDTemaRosaObjects1= [];
 gdjs.temaCode.GDTemaRosaObjects2= [];
+gdjs.temaCode.GDTemaRosaObjects3= [];
 gdjs.temaCode.GDEtiquetaVerdeObjects1= [];
 gdjs.temaCode.GDEtiquetaVerdeObjects2= [];
+gdjs.temaCode.GDEtiquetaVerdeObjects3= [];
 gdjs.temaCode.GDEtiquetaAzulObjects1= [];
 gdjs.temaCode.GDEtiquetaAzulObjects2= [];
+gdjs.temaCode.GDEtiquetaAzulObjects3= [];
 gdjs.temaCode.GDEtiquetaAmarilloObjects1= [];
 gdjs.temaCode.GDEtiquetaAmarilloObjects2= [];
+gdjs.temaCode.GDEtiquetaAmarilloObjects3= [];
 gdjs.temaCode.GDEtiquetaRosaObjects1= [];
 gdjs.temaCode.GDEtiquetaRosaObjects2= [];
+gdjs.temaCode.GDEtiquetaRosaObjects3= [];
 gdjs.temaCode.GDMarcaTemaObjects1= [];
 gdjs.temaCode.GDMarcaTemaObjects2= [];
+gdjs.temaCode.GDMarcaTemaObjects3= [];
 gdjs.temaCode.GDIdiomaESObjects1= [];
 gdjs.temaCode.GDIdiomaESObjects2= [];
+gdjs.temaCode.GDIdiomaESObjects3= [];
 gdjs.temaCode.GDIdiomaENObjects1= [];
 gdjs.temaCode.GDIdiomaENObjects2= [];
+gdjs.temaCode.GDIdiomaENObjects3= [];
 gdjs.temaCode.GDIdiomaDEObjects1= [];
 gdjs.temaCode.GDIdiomaDEObjects2= [];
+gdjs.temaCode.GDIdiomaDEObjects3= [];
 gdjs.temaCode.GDIdiomaFRObjects1= [];
 gdjs.temaCode.GDIdiomaFRObjects2= [];
+gdjs.temaCode.GDIdiomaFRObjects3= [];
 gdjs.temaCode.GDIdiomaHeaderObjects1= [];
 gdjs.temaCode.GDIdiomaHeaderObjects2= [];
+gdjs.temaCode.GDIdiomaHeaderObjects3= [];
 gdjs.temaCode.GDMarcaIdiomaObjects1= [];
 gdjs.temaCode.GDMarcaIdiomaObjects2= [];
+gdjs.temaCode.GDMarcaIdiomaObjects3= [];
 gdjs.temaCode.GDVistaPreviaObjects1= [];
 gdjs.temaCode.GDVistaPreviaObjects2= [];
+gdjs.temaCode.GDVistaPreviaObjects3= [];
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects1= [];
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects2= [];
+gdjs.temaCode.GDEtiquetaPersonalizadoObjects3= [];
 gdjs.temaCode.GDRuedaColorObjects1= [];
 gdjs.temaCode.GDRuedaColorObjects2= [];
+gdjs.temaCode.GDRuedaColorObjects3= [];
 
 
 gdjs.temaCode.mapOfGDgdjs_9546temaCode_9546GDRuedaColorObjects1Objects = Hashtable.newFrom({"RuedaColor": gdjs.temaCode.GDRuedaColorObjects1});
-gdjs.temaCode.userFunc0x25b59c0 = function GDJSInlineCode(runtimeScene, objects) {
+gdjs.temaCode.userFunc0x2e81990 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const o = objects[0];
   const cx = o.getCenterXInScene();
@@ -78,7 +99,7 @@ gdjs.copyArray(gdjs.temaCode.GDRuedaColorObjects1, gdjs.temaCode.GDRuedaColorObj
 
 
 const objects = gdjs.temaCode.GDRuedaColorObjects2;
-gdjs.temaCode.userFunc0x25b59c0(runtimeScene, objects);
+gdjs.temaCode.userFunc0x2e81990(runtimeScene, objects);
 
 }
 
@@ -90,7 +111,7 @@ let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("MarcaTema"), gdjs.temaCode.GDMarcaTemaObjects1);
 gdjs.copyArray(runtimeScene.getObjects("VistaPrevia"), gdjs.temaCode.GDVistaPreviaObjects1);
-{runtimeScene.getGame().getVariables().getFromIndex(6).setString(gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber()) + ";" + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) + ";" + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber()));
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString(gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber()) + ";" + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber()) + ";" + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
 }
 {for(var i = 0, len = gdjs.temaCode.GDVistaPreviaObjects1.length ;i < len;++i) {
     gdjs.temaCode.GDVistaPreviaObjects1[i].setColor(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString());
@@ -116,6 +137,119 @@ gdjs.copyArray(runtimeScene.getObjects("VistaPrevia"), gdjs.temaCode.GDVistaPrev
 
 
 };gdjs.temaCode.eventsList1 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber()) > 0.0005);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+};gdjs.temaCode.eventsList2 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() + (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber()) * 0.35);
+}
+
+{ //Subevents
+gdjs.temaCode.eventsList1(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 2);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 2, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(2);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 585 + 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + 585 - 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() - 1266 + 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + 1266 - 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+};gdjs.temaCode.eventsList3 = function(runtimeScene) {
 
 {
 
@@ -848,11 +982,11 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("MarcaTema"), gdjs.temaCode.GDMarcaTemaObjects1);
 gdjs.copyArray(runtimeScene.getObjects("VistaPrevia"), gdjs.temaCode.GDVistaPreviaObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))));
+{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))));
+{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))));
+{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))));
 }
 {for(var i = 0, len = gdjs.temaCode.GDVistaPreviaObjects1.length ;i < len;++i) {
     gdjs.temaCode.GDVistaPreviaObjects1[i].setColor(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString());
@@ -907,6 +1041,147 @@ gdjs.temaCode.eventsList0(runtimeScene);} //End of subevents
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtsExt__PinchGesture__EnableCameraPinch.func(runtimeScene, true, null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchLayer.func(runtimeScene, "", null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchConstraint.func(runtimeScene, "Zoom only", null);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 4);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 4, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "arriba", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() - gdjs.evtTools.input.getCursorX(runtimeScene, "", 0)), "", 0);
+}
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "", 0)), "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber(), "", 0);
+}
+{gdjs.evtTools.camera.setCameraY(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+gdjs.temaCode.eventsList2(runtimeScene);
+}
+
+
 };
 
 gdjs.temaCode.func = function(runtimeScene) {
@@ -914,90 +1189,132 @@ runtimeScene.getOnceTriggers().startNewFrame();
 
 gdjs.temaCode.GDNewSpriteObjects1.length = 0;
 gdjs.temaCode.GDNewSpriteObjects2.length = 0;
+gdjs.temaCode.GDNewSpriteObjects3.length = 0;
 gdjs.temaCode.GDNewSprite2Objects1.length = 0;
 gdjs.temaCode.GDNewSprite2Objects2.length = 0;
+gdjs.temaCode.GDNewSprite2Objects3.length = 0;
 gdjs.temaCode.GDNewSprite3Objects1.length = 0;
 gdjs.temaCode.GDNewSprite3Objects2.length = 0;
+gdjs.temaCode.GDNewSprite3Objects3.length = 0;
 gdjs.temaCode.GDTemaVerdeObjects1.length = 0;
 gdjs.temaCode.GDTemaVerdeObjects2.length = 0;
+gdjs.temaCode.GDTemaVerdeObjects3.length = 0;
 gdjs.temaCode.GDTemaAzulObjects1.length = 0;
 gdjs.temaCode.GDTemaAzulObjects2.length = 0;
+gdjs.temaCode.GDTemaAzulObjects3.length = 0;
 gdjs.temaCode.GDTemaAmarilloObjects1.length = 0;
 gdjs.temaCode.GDTemaAmarilloObjects2.length = 0;
+gdjs.temaCode.GDTemaAmarilloObjects3.length = 0;
 gdjs.temaCode.GDTemaRosaObjects1.length = 0;
 gdjs.temaCode.GDTemaRosaObjects2.length = 0;
+gdjs.temaCode.GDTemaRosaObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaVerdeObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaVerdeObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaVerdeObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaAzulObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaAzulObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaAzulObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaAmarilloObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaAmarilloObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaAmarilloObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaRosaObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaRosaObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaRosaObjects3.length = 0;
 gdjs.temaCode.GDMarcaTemaObjects1.length = 0;
 gdjs.temaCode.GDMarcaTemaObjects2.length = 0;
+gdjs.temaCode.GDMarcaTemaObjects3.length = 0;
 gdjs.temaCode.GDIdiomaESObjects1.length = 0;
 gdjs.temaCode.GDIdiomaESObjects2.length = 0;
+gdjs.temaCode.GDIdiomaESObjects3.length = 0;
 gdjs.temaCode.GDIdiomaENObjects1.length = 0;
 gdjs.temaCode.GDIdiomaENObjects2.length = 0;
+gdjs.temaCode.GDIdiomaENObjects3.length = 0;
 gdjs.temaCode.GDIdiomaDEObjects1.length = 0;
 gdjs.temaCode.GDIdiomaDEObjects2.length = 0;
+gdjs.temaCode.GDIdiomaDEObjects3.length = 0;
 gdjs.temaCode.GDIdiomaFRObjects1.length = 0;
 gdjs.temaCode.GDIdiomaFRObjects2.length = 0;
+gdjs.temaCode.GDIdiomaFRObjects3.length = 0;
 gdjs.temaCode.GDIdiomaHeaderObjects1.length = 0;
 gdjs.temaCode.GDIdiomaHeaderObjects2.length = 0;
+gdjs.temaCode.GDIdiomaHeaderObjects3.length = 0;
 gdjs.temaCode.GDMarcaIdiomaObjects1.length = 0;
 gdjs.temaCode.GDMarcaIdiomaObjects2.length = 0;
+gdjs.temaCode.GDMarcaIdiomaObjects3.length = 0;
 gdjs.temaCode.GDVistaPreviaObjects1.length = 0;
 gdjs.temaCode.GDVistaPreviaObjects2.length = 0;
+gdjs.temaCode.GDVistaPreviaObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaPersonalizadoObjects3.length = 0;
 gdjs.temaCode.GDRuedaColorObjects1.length = 0;
 gdjs.temaCode.GDRuedaColorObjects2.length = 0;
+gdjs.temaCode.GDRuedaColorObjects3.length = 0;
 
-gdjs.temaCode.eventsList1(runtimeScene);
+gdjs.temaCode.eventsList3(runtimeScene);
 gdjs.temaCode.GDNewSpriteObjects1.length = 0;
 gdjs.temaCode.GDNewSpriteObjects2.length = 0;
+gdjs.temaCode.GDNewSpriteObjects3.length = 0;
 gdjs.temaCode.GDNewSprite2Objects1.length = 0;
 gdjs.temaCode.GDNewSprite2Objects2.length = 0;
+gdjs.temaCode.GDNewSprite2Objects3.length = 0;
 gdjs.temaCode.GDNewSprite3Objects1.length = 0;
 gdjs.temaCode.GDNewSprite3Objects2.length = 0;
+gdjs.temaCode.GDNewSprite3Objects3.length = 0;
 gdjs.temaCode.GDTemaVerdeObjects1.length = 0;
 gdjs.temaCode.GDTemaVerdeObjects2.length = 0;
+gdjs.temaCode.GDTemaVerdeObjects3.length = 0;
 gdjs.temaCode.GDTemaAzulObjects1.length = 0;
 gdjs.temaCode.GDTemaAzulObjects2.length = 0;
+gdjs.temaCode.GDTemaAzulObjects3.length = 0;
 gdjs.temaCode.GDTemaAmarilloObjects1.length = 0;
 gdjs.temaCode.GDTemaAmarilloObjects2.length = 0;
+gdjs.temaCode.GDTemaAmarilloObjects3.length = 0;
 gdjs.temaCode.GDTemaRosaObjects1.length = 0;
 gdjs.temaCode.GDTemaRosaObjects2.length = 0;
+gdjs.temaCode.GDTemaRosaObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaVerdeObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaVerdeObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaVerdeObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaAzulObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaAzulObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaAzulObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaAmarilloObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaAmarilloObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaAmarilloObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaRosaObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaRosaObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaRosaObjects3.length = 0;
 gdjs.temaCode.GDMarcaTemaObjects1.length = 0;
 gdjs.temaCode.GDMarcaTemaObjects2.length = 0;
+gdjs.temaCode.GDMarcaTemaObjects3.length = 0;
 gdjs.temaCode.GDIdiomaESObjects1.length = 0;
 gdjs.temaCode.GDIdiomaESObjects2.length = 0;
+gdjs.temaCode.GDIdiomaESObjects3.length = 0;
 gdjs.temaCode.GDIdiomaENObjects1.length = 0;
 gdjs.temaCode.GDIdiomaENObjects2.length = 0;
+gdjs.temaCode.GDIdiomaENObjects3.length = 0;
 gdjs.temaCode.GDIdiomaDEObjects1.length = 0;
 gdjs.temaCode.GDIdiomaDEObjects2.length = 0;
+gdjs.temaCode.GDIdiomaDEObjects3.length = 0;
 gdjs.temaCode.GDIdiomaFRObjects1.length = 0;
 gdjs.temaCode.GDIdiomaFRObjects2.length = 0;
+gdjs.temaCode.GDIdiomaFRObjects3.length = 0;
 gdjs.temaCode.GDIdiomaHeaderObjects1.length = 0;
 gdjs.temaCode.GDIdiomaHeaderObjects2.length = 0;
+gdjs.temaCode.GDIdiomaHeaderObjects3.length = 0;
 gdjs.temaCode.GDMarcaIdiomaObjects1.length = 0;
 gdjs.temaCode.GDMarcaIdiomaObjects2.length = 0;
+gdjs.temaCode.GDMarcaIdiomaObjects3.length = 0;
 gdjs.temaCode.GDVistaPreviaObjects1.length = 0;
 gdjs.temaCode.GDVistaPreviaObjects2.length = 0;
+gdjs.temaCode.GDVistaPreviaObjects3.length = 0;
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects1.length = 0;
 gdjs.temaCode.GDEtiquetaPersonalizadoObjects2.length = 0;
+gdjs.temaCode.GDEtiquetaPersonalizadoObjects3.length = 0;
 gdjs.temaCode.GDRuedaColorObjects1.length = 0;
 gdjs.temaCode.GDRuedaColorObjects2.length = 0;
+gdjs.temaCode.GDRuedaColorObjects3.length = 0;
 
 
 return;

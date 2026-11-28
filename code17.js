@@ -294,7 +294,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_tiempo_ordinario_1"), gdjs.Calenda
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -398,7 +398,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(0);
 }
 elseEventsChainSatisfied = true;
 }
@@ -440,7 +440,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_adviento"), gdjs.Calendario_32lit_
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -544,7 +544,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -586,7 +586,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_navidad"), gdjs.Calendario_32lit_2
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -690,7 +690,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(2);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(2);
 }
 elseEventsChainSatisfied = true;
 }
@@ -732,7 +732,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_tiempo_ordinario_2"), gdjs.Calenda
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -836,7 +836,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(3);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(3);
 }
 elseEventsChainSatisfied = true;
 }
@@ -878,7 +878,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_cuaresma"), gdjs.Calendario_32lit_
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -982,7 +982,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(4);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(4);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1024,7 +1024,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_semana_santa"), gdjs.Calendario_32
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1128,7 +1128,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(5);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(5);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1170,7 +1170,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_triduo_pascual"), gdjs.Calendario_
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1274,7 +1274,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(6);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(6);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1316,7 +1316,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_pascua"), gdjs.Calendario_32lit_25
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1420,7 +1420,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(7);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(7);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1462,7 +1462,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_pentecostes"), gdjs.Calendario_32l
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1566,7 +1566,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(8);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(8);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1608,7 +1608,7 @@ gdjs.copyArray(runtimeScene.getObjects("texto_tiempo_ordinario_3"), gdjs.Calenda
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects2[i].hide();
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -1712,7 +1712,7 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
     gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1[i].hide(false);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(9);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(9);
 }
 elseEventsChainSatisfied = true;
 }
@@ -2233,11 +2233,11 @@ let elseEventsChainSatisfied = false;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
 }
 }
 if (isConditionTrue_0) {
@@ -2374,11 +2374,11 @@ let elseEventsChainSatisfied = false;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
 }
 }
 if (isConditionTrue_0) {
@@ -2515,11 +2515,11 @@ let elseEventsChainSatisfied = false;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+{isConditionTrue_0 = (gdjs.Calendario_32lit_250rgicoCode.localVariables[1].getFromIndex(0).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
 }
 }
 if (isConditionTrue_0) {
@@ -2747,7 +2747,7 @@ else if (gdjs.Calendario_32lit_250rgicoCode.forEachIndex3 < gdjs.Calendario_32li
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3[i];
         ++k;
@@ -2755,7 +2755,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3[i];
         ++k;
@@ -2763,7 +2763,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advien
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3[i];
         ++k;
@@ -2771,7 +2771,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navida
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3[i];
         ++k;
@@ -2779,7 +2779,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3[i];
         ++k;
@@ -2787,7 +2787,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuares
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3[i];
         ++k;
@@ -2795,7 +2795,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3[i];
         ++k;
@@ -2803,7 +2803,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3[i];
         ++k;
@@ -2811,7 +2811,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascua
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3[i];
         ++k;
@@ -2819,7 +2819,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentec
 }
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects3.length = k;
 for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3.length;i<l;++i) {
-    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() ) {
+    if ( gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[i].getVariableNumber(gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[i].getVariables().get("Indice")) == runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() ) {
         isConditionTrue_0 = true;
         gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[k] = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3[i];
         ++k;
@@ -2828,7 +2828,7 @@ for (var i = 0, k = 0, l = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo
 gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() >= 0);
 }
 }
 if (isConditionTrue_0) {
@@ -3378,10 +3378,10 @@ gdjs.Calendario_32lit_250rgicoCode.localVariables.pop();
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() >= 0);
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(1);
+{runtimeScene.getScene().getVariables().getFromIndex(8).setNumber(1);
 }
 }
 
@@ -3393,14 +3393,14 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
 }
 }
 
 }
 
 
-};gdjs.Calendario_32lit_250rgicoCode.userFunc0x1b30eb8 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Calendario_32lit_250rgicoCode.userFunc0x333a9a0 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -3461,12 +3461,12 @@ objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objec
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1);
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1);
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1);
-gdjs.Calendario_32lit_250rgicoCode.userFunc0x1b30eb8(runtimeScene, objects);
+gdjs.Calendario_32lit_250rgicoCode.userFunc0x333a9a0(runtimeScene, objects);
 
 }
 
 
-};gdjs.Calendario_32lit_250rgicoCode.userFunc0x2e0d348 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.Calendario_32lit_250rgicoCode.userFunc0x2956238 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -3537,7 +3537,7 @@ objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pen
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1);
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1);
 objects.push.apply(objects,gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1);
-gdjs.Calendario_32lit_250rgicoCode.userFunc0x2e0d348(runtimeScene, objects);
+gdjs.Calendario_32lit_250rgicoCode.userFunc0x2956238(runtimeScene, objects);
 
 }
 
@@ -6656,6 +6656,131 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
 
 {
 
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) > 0.0005);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+};gdjs.Calendario_32lit_250rgicoCode.eventsList24 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) * 0.35);
+}
+
+{ //Subevents
+gdjs.Calendario_32lit_250rgicoCode.eventsList23(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 2);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 2, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(2);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 585 + 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + 585 - 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300 - 1266 + 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), 3000 + 1266 - 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Titulo", 0);
+}
+}
+
+}
+
+
+};gdjs.Calendario_32lit_250rgicoCode.eventsList25 = function(runtimeScene) {
+
+{
+
 gdjs.copyArray(runtimeScene.getObjects("boton_tiempo_ordinario_1"), gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1);
 
 let isConditionTrue_0 = false;
@@ -6913,7 +7038,7 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(-1);
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(-1);
 }
 
 { //Subevents
@@ -6973,7 +7098,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() != runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber() != runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
 }
 if (isConditionTrue_0) {
 
@@ -6991,13 +7116,13 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(17).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(0);
 }
 }
 
@@ -7011,11 +7136,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "", 0)), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "", 0)), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(17).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "", 0));
 }
 }
 
@@ -7030,13 +7155,13 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber()) > 2);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber()) > 2);
 }
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber()), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber()), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(14).mul(0.88);
+{runtimeScene.getScene().getVariables().getFromIndex(18).mul(0.88);
 }
 }
 
@@ -7047,7 +7172,10 @@ if (isConditionTrue_0) {
 
 
 let isConditionTrue_0 = false;
-{
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
 {gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300, 3000), "", 0);
 }
 }
@@ -10272,9 +10400,9 @@ gdjs.copyArray(runtimeScene.getObjects("texto_triduo_pascual"), gdjs.Calendario_
 gdjs.copyArray(runtimeScene.getObjects("titulo"), gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1);
 gdjs.copyArray(runtimeScene.getObjects("titulo_calendario"), gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1);
 gdjs.copyArray(runtimeScene.getObjects("volver_calendario"), gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(0).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
+{runtimeScene.getScene().getVariables().getFromIndex(4).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length ;i < len;++i) {
     gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -10955,52 +11083,52 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length ;i < len;++i) {
@@ -11053,52 +11181,52 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1.len
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDvolver_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDboton_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDfondo_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtituloObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length ;i < len;++i) {
@@ -11249,67 +11377,67 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDNewSprite2Objects1.len
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1.length ;i < len;++i) {
@@ -11377,67 +11505,67 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95951Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595advientoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595navidadObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95952Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595cuaresmaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595semana_9595santaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595triduo_9595pascualObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pascuaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595pentecostesObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDetiqueta_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1.length ;i < len;++i) {
-    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+    gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595ordinario_95953Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtitulo_9595calendarioObjects1.length ;i < len;++i) {
@@ -12234,6 +12362,137 @@ for(var i = 0, len = gdjs.Calendario_32lit_250rgicoCode.GDtexto_9595tiempo_9595o
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtsExt__PinchGesture__EnableCameraPinch.func(runtimeScene, true, null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchLayer.func(runtimeScene, "", null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchConstraint.func(runtimeScene, "Zoom only", null);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 4);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 4, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Titulo", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - gdjs.evtTools.input.getCursorX(runtimeScene, "", 0)), "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+gdjs.Calendario_32lit_250rgicoCode.eventsList24(runtimeScene);
+}
+
+
 };
 
 gdjs.Calendario_32lit_250rgicoCode.func = function(runtimeScene) {
@@ -12435,7 +12694,7 @@ gdjs.Calendario_32lit_250rgicoCode.GDcanta_9595tu_9595feObjects3.length = 0;
 gdjs.Calendario_32lit_250rgicoCode.GDcanta_9595tu_9595feObjects4.length = 0;
 gdjs.Calendario_32lit_250rgicoCode.GDcanta_9595tu_9595feObjects5.length = 0;
 
-gdjs.Calendario_32lit_250rgicoCode.eventsList23(runtimeScene);
+gdjs.Calendario_32lit_250rgicoCode.eventsList25(runtimeScene);
 gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects1.length = 0;
 gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects2.length = 0;
 gdjs.Calendario_32lit_250rgicoCode.GDfondo_9595calendarioObjects3.length = 0;

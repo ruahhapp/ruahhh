@@ -9,76 +9,76 @@
   "background_color": "black",
   "categories": ["games", "entertainment"],
   "icons": [{
-        "src": "ios-icon-20.png",
+        "src": "d921204afe9198dccfdcf63740f5f6318cb26c57bc0983a05c34b9df57cab7c2-ios-icon-20.png",
         "sizes": "20x20"
       },{
-        "src": "ios-icon-29.png",
+        "src": "ecfc791455ed43e5ea51ed9927063e62aacd900506d90762d6190a6ce302c556-ios-icon-29.png",
         "sizes": "29x29"
       },{
-        "src": "android-icon-36.png",
+        "src": "e56dcb11c0f8acd9cc87bee5c806e306e4a9cc49e3d201ee3e68f03b7d200a85-android-icon-36.png",
         "sizes": "36x36"
       },{
-        "src": "ios-icon-40.png",
+        "src": "4ab35706f7a6d664d916d2c5e3b2582c3379936a3252a04ae6848fbce58273c2-ios-icon-40.png",
         "sizes": "40x40"
       },{
-        "src": "android-icon-48.png",
+        "src": "44675b0dcde5f329ceb1bb6e49d8830008a0b7e7761e004af3aba204a30da3e7-android-icon-48.png",
         "sizes": "48x48"
       },{
-        "src": "ios-icon-50.png",
+        "src": "8267c4aca140815ef46e71acb7951f1fc6a8067eb6b019774782abfa26346522-ios-icon-50.png",
         "sizes": "50x50"
       },{
-        "src": "ios-icon-57.png",
+        "src": "a79fb9a6ca90b5c81556aafc92234773cd2f09dcd12f098c973d41f4871d5e7e-ios-icon-57.png",
         "sizes": "57x57"
       },{
-        "src": "ios-icon-58.png",
+        "src": "32c4a206fc5da30dd2bd39771ef784b82bd761325103f73e3cec30086e2f125d-ios-icon-58.png",
         "sizes": "58x58"
       },{
-        "src": "ios-icon-60.png",
+        "src": "518f013e1a729059c0cce41ccfd69f7b3ada7dc7ce6c080aa896e8909b295122-ios-icon-60.png",
         "sizes": "60x60"
       },{
-        "src": "android-icon-72.png",
+        "src": "a7c9b969cf2d5f0b10938965c3bb11e15d9bafd44aaf8854c5f6c89edcdd8a01-android-icon-72.png",
         "sizes": "72x72"
       },{
-        "src": "ios-icon-76.png",
+        "src": "7a0c3eff976c1a88d6dcc1b387f0c804103a34f7c546219688073eadf3d10dab-ios-icon-76.png",
         "sizes": "76x76"
       },{
-        "src": "ios-icon-80.png",
+        "src": "b50b103d7efe0e66af09b34f86aa7f8a82986178865db9394324f4d167fd3baa-ios-icon-80.png",
         "sizes": "80x80"
       },{
-        "src": "ios-icon-87.png",
+        "src": "7691ba0588ec99e73f400bd79e1ae65bac703c43809199e14ef023d5b68412cf-ios-icon-87.png",
         "sizes": "87x87"
       },{
-        "src": "android-icon-96.png",
+        "src": "eeff6ba7a1bcfe72677ce463ff58bc4b0e9f653ec939e41c68a87e3518027a53-android-icon-96.png",
         "sizes": "96x96"
       },{
-        "src": "ios-icon-100.png",
+        "src": "07d6f83f1b97266c57fb5e082d9c47797140953f8a1a2a6b16603e6ce095e94f-ios-icon-100.png",
         "sizes": "100x100"
       },{
-        "src": "ios-icon-114.png",
+        "src": "9879ff62208e0b495432105946e5fbe1897a4c0c98df2c53e055cab91573a2cb-ios-icon-114.png",
         "sizes": "114x114"
       },{
-        "src": "ios-icon-120.png",
+        "src": "94298362aab8fa6760ef8e2825acf30b44677361c4b97ba1d01cba7f998e6efa-ios-icon-120.png",
         "sizes": "120x120"
       },{
-        "src": "android-icon-144.png",
+        "src": "eb286dfe16638eafe02888631a4872e7645cbc89909f7279b106f1c3cb6e9c37-android-icon-144.png",
         "sizes": "144x144"
       },{
-        "src": "ios-icon-152.png",
+        "src": "c3823c3582610f182792e6c7fb011ef66a25acb87c80c67c85a910d91407f1c0-ios-icon-152.png",
         "sizes": "152x152"
       },{
-        "src": "ios-icon-167.png",
+        "src": "721ff06ea466767be844532e57dc28a221a55cdde48a1cb5311fa92cdae31b9f-ios-icon-167.png",
         "sizes": "167x167"
       },{
-        "src": "ios-icon-180.png",
+        "src": "a1f538d6b21c088d929bff38e872dc5350675619bc41c54b911152361655a626-ios-icon-180.png",
         "sizes": "180x180"
       },{
-        "src": "android-icon-192.png",
+        "src": "a9a71d422d86afd4fbf4b7eba65e153c545ba8a958809b66d748fdc20362cee3-android-icon-192.png",
         "sizes": "192x192"
       },{
-        "src": "desktop-icon-512.png",
+        "src": "e13b4b67957504b2f9e78c293b3385744ca00298a4b1d50ad13c7d2f38913b5c-desktop-icon-512.png",
         "sizes": "512x512"
       },{
-        "src": "ios-icon-1024.png",
+        "src": "65778455cb85f3b4baa2b7dc0fcd164c7ba3b83d9779a3e9b0aac66548381212-ios-icon-1024.png",
         "sizes": "1024x1024"
       }]
 }

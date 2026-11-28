@@ -115,7 +115,7 @@ gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects3= [];
 
 
 gdjs.menu_32cancioneroCode.mapOfGDgdjs_9546menu_959532cancioneroCode_9546GDboton_95959595entradaObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDacciondegrasiabotonObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDofertoriobotonObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDsantoObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDboton_95959595villancicosObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDcomunion_95959595botonObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDvirgenbotonObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDboton_95959595adoracionObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDaleluyaObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDcordero_95959595botonObjects1ObjectsGDgdjs_9546menu_959532cancioneroCode_9546GDboton_95959595shemaObjects1Objects = Hashtable.newFrom({"boton_entrada": gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1, "acciondegrasiaboton": gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1, "ofertorioboton": gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1, "santo": gdjs.menu_32cancioneroCode.GDsantoObjects1, "boton_villancicos": gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1, "comunion_boton": gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1, "virgenboton": gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1, "boton_adoracion": gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1, "aleluya": gdjs.menu_32cancioneroCode.GDaleluyaObjects1, "cordero_boton": gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1, "boton_shema": gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1});
-gdjs.menu_32cancioneroCode.userFunc0xa97218 = function GDJSInlineCode(runtimeScene) {
+gdjs.menu_32cancioneroCode.userFunc0x2ea5788 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const CAT = [
@@ -152,7 +152,7 @@ gdjs.menu_32cancioneroCode.eventsList0 = function(runtimeScene) {
 {
 
 
-gdjs.menu_32cancioneroCode.userFunc0xa97218(runtimeScene);
+gdjs.menu_32cancioneroCode.userFunc0x2ea5788(runtimeScene);
 
 }
 
@@ -169,27 +169,27 @@ gdjs.copyArray(runtimeScene.getObjects("ResBus4"), gdjs.menu_32cancioneroCode.GD
 gdjs.copyArray(runtimeScene.getObjects("ResBus5"), gdjs.menu_32cancioneroCode.GDResBus5Objects1);
 gdjs.copyArray(runtimeScene.getObjects("ResBus6"), gdjs.menu_32cancioneroCode.GDResBus6Objects1);
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus1Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(21).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus2Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(16).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(20).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus3Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(15).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(19).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus4Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(14).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(18).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus5Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(13).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(17).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus6Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(12).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(16).getAsString());
 }
 }
 }
@@ -197,7 +197,7 @@ gdjs.copyArray(runtimeScene.getObjects("ResBus6"), gdjs.menu_32cancioneroCode.GD
 }
 
 
-};gdjs.menu_32cancioneroCode.userFunc0x1ca0b88 = function GDJSInlineCode(runtimeScene) {
+};gdjs.menu_32cancioneroCode.userFunc0x2b82068 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const vars = runtimeScene.getVariables();
   const email = runtimeScene.getGame().getVariables().get("EmailPropuestas").getAsString();
@@ -211,7 +211,7 @@ gdjs.menu_32cancioneroCode.eventsList1 = function(runtimeScene) {
 {
 
 
-gdjs.menu_32cancioneroCode.userFunc0x1ca0b88(runtimeScene);
+gdjs.menu_32cancioneroCode.userFunc0x2b82068(runtimeScene);
 
 }
 
@@ -252,9 +252,9 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("InputAutor"), gdjs.menu_32cancioneroCode.GDInputAutorObjects2);
 /* Reuse gdjs.menu_32cancioneroCode.GDInputNombreObjects2 */
-{runtimeScene.getScene().getVariables().getFromIndex(4).setString((( gdjs.menu_32cancioneroCode.GDInputNombreObjects2.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDInputNombreObjects2[0].getBehavior("Text").getText()));
+{runtimeScene.getScene().getVariables().getFromIndex(8).setString((( gdjs.menu_32cancioneroCode.GDInputNombreObjects2.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDInputNombreObjects2[0].getBehavior("Text").getText()));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(3).setString((( gdjs.menu_32cancioneroCode.GDInputAutorObjects2.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDInputAutorObjects2[0].getBehavior("Text").getText()));
+{runtimeScene.getScene().getVariables().getFromIndex(7).setString((( gdjs.menu_32cancioneroCode.GDInputAutorObjects2.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDInputAutorObjects2[0].getBehavior("Text").getText()));
 }
 
 { //Subevents
@@ -288,7 +288,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.menu_32cancioneroCode.userFunc0xb92060 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.menu_32cancioneroCode.userFunc0x309f960 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -367,12 +367,12 @@ objects.push.apply(objects,gdjs.menu_32cancioneroCode.GDResBus5Objects1);
 objects.push.apply(objects,gdjs.menu_32cancioneroCode.GDResBus6Objects1);
 objects.push.apply(objects,gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1);
 objects.push.apply(objects,gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1);
-gdjs.menu_32cancioneroCode.userFunc0xb92060(runtimeScene, objects);
+gdjs.menu_32cancioneroCode.userFunc0x309f960(runtimeScene, objects);
 
 }
 
 
-};gdjs.menu_32cancioneroCode.userFunc0x132f150 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.menu_32cancioneroCode.userFunc0x2c82d88 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
   const gv = runtimeScene.getGame().getVariables();
   const ct = gv.get('ColorTema').getAsString();
@@ -402,7 +402,7 @@ gdjs.menu_32cancioneroCode.eventsList4 = function(runtimeScene) {
 gdjs.copyArray(runtimeScene.getObjects("NewText"), gdjs.menu_32cancioneroCode.GDNewTextObjects1);
 
 const objects = gdjs.menu_32cancioneroCode.GDNewTextObjects1;
-gdjs.menu_32cancioneroCode.userFunc0x132f150(runtimeScene, objects);
+gdjs.menu_32cancioneroCode.userFunc0x2c82d88(runtimeScene, objects);
 
 }
 
@@ -2486,6 +2486,133 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 
 
 };gdjs.menu_32cancioneroCode.eventsList6 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) > 0.0005);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+};gdjs.menu_32cancioneroCode.eventsList7 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) - runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()) * 0.35);
+}
+
+{ //Subevents
+gdjs.menu_32cancioneroCode.eventsList6(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 2);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 2, "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(2);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 585 + 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + 585 - 585 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300 - 1266 + 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), 3060 + 1266 - 1266 / gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0)), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Scroller", 0);
+}
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Capa cancionero", 0);
+}
+}
+
+}
+
+
+};gdjs.menu_32cancioneroCode.eventsList8 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -2497,13 +2624,13 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(21).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(25).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(22).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(26).setNumber(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(0);
+{runtimeScene.getScene().getVariables().getFromIndex(24).setNumber(0);
 }
 }
 
@@ -2517,11 +2644,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(24).setNumber(runtimeScene.getScene().getVariables().getFromIndex(23).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
+{runtimeScene.getScene().getVariables().getFromIndex(23).setNumber(gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0));
 }
 }
 
@@ -2536,13 +2663,13 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber()) > 2);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber()) > 2);
 }
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber()), "", 0);
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber()), "", 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(20).mul(0.88);
+{runtimeScene.getScene().getVariables().getFromIndex(24).mul(0.88);
 }
 }
 
@@ -2553,7 +2680,10 @@ if (isConditionTrue_0) {
 
 
 let isConditionTrue_0 = false;
-{
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
 {gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.clamp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), 1300, 3060), "", 0);
 }
 }
@@ -2831,7 +2961,7 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDAtrasObjects1.length;i<l
 gdjs.menu_32cancioneroCode.GDAtrasObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 }
 if (isConditionTrue_0) {
@@ -2858,11 +2988,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects
 gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -2894,11 +3024,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjec
 gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -2930,11 +3060,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1.l
 gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -2966,11 +3096,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDsantoObjects1.length;i<l
 gdjs.menu_32cancioneroCode.GDsantoObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3002,11 +3132,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjec
 gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3038,11 +3168,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects
 gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3074,11 +3204,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDcomunion_9595botonObject
 gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3110,11 +3240,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1.leng
 gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3146,11 +3276,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDboton_9595villancicosObj
 gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -3182,11 +3312,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDaleluyaObjects1.length;i
 gdjs.menu_32cancioneroCode.GDaleluyaObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -5366,7 +5496,7 @@ gdjs.copyArray(runtimeScene.getObjects("NewText"), gdjs.menu_32cancioneroCode.GD
 let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("BuscadorInput"), gdjs.menu_32cancioneroCode.GDBuscadorInputObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(18).setString((( gdjs.menu_32cancioneroCode.GDBuscadorInputObjects1.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDBuscadorInputObjects1[0].getBehavior("Text").getText()));
+{runtimeScene.getScene().getVariables().getFromIndex(22).setString((( gdjs.menu_32cancioneroCode.GDBuscadorInputObjects1.length === 0 ) ? "" :gdjs.menu_32cancioneroCode.GDBuscadorInputObjects1[0].getBehavior("Text").getText()));
 }
 
 { //Subevents
@@ -5382,7 +5512,7 @@ gdjs.menu_32cancioneroCode.eventsList0(runtimeScene);} //End of subevents
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(17).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(21).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus1"), gdjs.menu_32cancioneroCode.GDResBus1Objects1);
@@ -5420,7 +5550,7 @@ elseEventsChainSatisfied = true;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(16).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(20).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus2"), gdjs.menu_32cancioneroCode.GDResBus2Objects1);
@@ -5458,7 +5588,7 @@ elseEventsChainSatisfied = true;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(15).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(19).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus3"), gdjs.menu_32cancioneroCode.GDResBus3Objects1);
@@ -5496,7 +5626,7 @@ elseEventsChainSatisfied = true;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus4"), gdjs.menu_32cancioneroCode.GDResBus4Objects1);
@@ -5534,7 +5664,7 @@ elseEventsChainSatisfied = true;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(17).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus5"), gdjs.menu_32cancioneroCode.GDResBus5Objects1);
@@ -5572,7 +5702,7 @@ elseEventsChainSatisfied = true;
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(16).getAsString() == "");
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("ResBus6"), gdjs.menu_32cancioneroCode.GDResBus6Objects1);
@@ -5620,13 +5750,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus1Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus1Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(17).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(21).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5653,13 +5783,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus2Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus2Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(16).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(20).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5686,13 +5816,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus3Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus3Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(15).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(19).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5719,13 +5849,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus4Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus4Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(14).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(18).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5752,13 +5882,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus5Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus5Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(13).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(17).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5785,13 +5915,13 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDResBus6Objects1.length;i
 gdjs.menu_32cancioneroCode.GDResBus6Objects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber());
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
 }
-{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(12).getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(3).setString(runtimeScene.getScene().getVariables().getFromIndex(16).getAsString());
 }
 {runtimeScene.getGame().getVariables().getFromIndex(22).setString("menu cancionero");
 }
@@ -5808,11 +5938,11 @@ if (isConditionTrue_0) {
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(22).getAsString() == "");
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 if (isConditionTrue_0) {
@@ -6005,6 +6135,34 @@ isConditionTrue_0 = false;
 {let isConditionTrue_1 = false;
 isConditionTrue_0 = false;
 {
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(21).getAsString() != "");
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(20).getAsString() != "");
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(19).getAsString() != "");
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(18).getAsString() != "");
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
 {isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(17).getAsString() != "");
 }
 if(isConditionTrue_1) {
@@ -6013,34 +6171,6 @@ if(isConditionTrue_1) {
 }
 {
 {isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(16).getAsString() != "");
-}
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(15).getAsString() != "");
-}
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(14).getAsString() != "");
-}
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() != "");
-}
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsString() != "");
 }
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
@@ -6080,11 +6210,11 @@ for (var i = 0, k = 0, l = gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1.
 gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber() - gdjs.evtTools.input.getCursorY(runtimeScene, "Capa cancionero", 0)) < 30);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(5).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(9).getAsBoolean();
 }
 }
 }
@@ -6152,9 +6282,9 @@ gdjs.copyArray(runtimeScene.getObjects("santo"), gdjs.menu_32cancioneroCode.GDsa
 gdjs.copyArray(runtimeScene.getObjects("segundo_fondo_oraciones_"), gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1);
 gdjs.copyArray(runtimeScene.getObjects("tapa"), gdjs.menu_32cancioneroCode.GDtapaObjects1);
 gdjs.copyArray(runtimeScene.getObjects("virgenboton"), gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(2).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
+{runtimeScene.getScene().getVariables().getFromIndex(6).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.55)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.55)));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString(gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), 0, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), 0, gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";"))) * 0.25 + 191)) + ";" + gdjs.evtTools.common.toString(Math.round(gdjs.evtTools.common.toNumber(gdjs.evtTools.string.subStr(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), gdjs.evtTools.string.strFind(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString(), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString())), ";") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(6).getAsString()))) * 0.25 + 191)));
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length ;i < len;++i) {
     gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1[i].getBehavior("Effect").enableEffect("AzulOscuro", false);
@@ -6637,79 +6767,79 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDfondofondoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDfondofondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDfondofondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDaleluyaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDaleluyaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDaleluyaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDAtrasObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDAtrasObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDAtrasObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDtapaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDtapaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDtapaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus1Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus2Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus3Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus4Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus5Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus6Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length ;i < len;++i) {
@@ -6789,79 +6919,79 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDfondofondoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDfondofondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDfondofondoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDacciondegrasiabotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDofertoriobotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsantoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDsantoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595adoracionObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDaleluyaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDaleluyaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDaleluyaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDcordero_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDcomunion_9595botonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDvirgenbotonObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595villancicosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDAtrasObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDAtrasObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDAtrasObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDtapaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDtapaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDtapaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewSpriteObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewSprite2Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewSprite2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus1Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus1Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus2Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus2Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus3Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus3Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus4Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus4Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus5Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus5Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDResBus6Objects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDResBus6Objects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDDrawerResultadosObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length ;i < len;++i) {
@@ -7093,7 +7223,7 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewTextObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewTextObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(2).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewTextObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomOscuro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewTextObjects1.length ;i < len;++i) {
@@ -7101,7 +7231,7 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewTextObjects1.length ;i < len;++i) {
-    gdjs.menu_32cancioneroCode.GDNewTextObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
+    gdjs.menu_32cancioneroCode.GDNewTextObjects1[i].getBehavior("Effect").setEffectStringParameter("CustomClaro", "newColor", runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
 }
 }
 {for(var i = 0, len = gdjs.menu_32cancioneroCode.GDNewTextObjects1.length ;i < len;++i) {
@@ -7175,7 +7305,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "LeePix") > 0.5;
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("boton_entrada"), gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(0).setString("PIXEL=" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelRed.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + ";" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelGreen.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + ";" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelBlue.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + " camY=" + gdjs.evtTools.common.toString(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0)));
+{runtimeScene.getScene().getVariables().getFromIndex(4).setString("PIXEL=" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelRed.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + ";" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelGreen.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + ";" + gdjs.evtTools.common.toString(gdjs.evtsExt__ReadPixels__ReadPixelBlue.func(runtimeScene, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getPointX("")) + 45, (( gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1.length === 0 ) ? 0 :gdjs.menu_32cancioneroCode.GDboton_9595entradaObjects1[0].getCenterYInScene()) - gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), null)) + " camY=" + gdjs.evtTools.common.toString(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0)));
 }
 }
 
@@ -7554,6 +7684,139 @@ for(var i = 0, len = gdjs.menu_32cancioneroCode.GDDrawerFijoObjects1.length ;i <
 
 }
 
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtsExt__PinchGesture__EnableCameraPinch.func(runtimeScene, true, null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchLayer.func(runtimeScene, "", null);
+}
+{gdjs.evtsExt__PinchGesture__SetCameraPinchConstraint.func(runtimeScene, "Zoom only", null);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) < 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 1, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 4);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 4, "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Scroller", 0);
+}
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0), "Capa cancionero", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.hasAnyTouchOrMouseStarted(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) > 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0) + (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - gdjs.evtTools.input.getCursorX(runtimeScene, "", 0)), "", 0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.input.getCursorX(runtimeScene, "", 0));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.camera.getCameraZoom(runtimeScene, "", 0) == 1);
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.setCameraX(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber(), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+gdjs.menu_32cancioneroCode.eventsList7(runtimeScene);
+}
+
 }
 
 };
@@ -7673,7 +7936,7 @@ gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects1.length = 0;
 gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects2.length = 0;
 gdjs.menu_32cancioneroCode.GDboton_9595shemaObjects3.length = 0;
 
-gdjs.menu_32cancioneroCode.eventsList6(runtimeScene);
+gdjs.menu_32cancioneroCode.eventsList8(runtimeScene);
 gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects1.length = 0;
 gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects2.length = 0;
 gdjs.menu_32cancioneroCode.GDsegundo_9595fondo_9595oraciones_9595Objects3.length = 0;
